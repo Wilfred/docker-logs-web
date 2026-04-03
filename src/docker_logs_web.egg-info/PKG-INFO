@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: docker-logs-web
+Version: 0.1.0
+Summary: Web UI for viewing Docker container logs
+License-Expression: MIT
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn[standard]>=0.29
+Requires-Dist: docker>=7.0
+Dynamic: license-file
