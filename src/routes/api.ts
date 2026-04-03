@@ -33,7 +33,7 @@ export function createApiRouter(
         }));
 
       res.json(containers);
-    } catch (err) {
+    } catch {
       res.status(500).json({ error: 'Failed to list containers' });
     }
   });
