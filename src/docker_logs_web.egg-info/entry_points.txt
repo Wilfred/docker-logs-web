@@ -1,2 +1,0 @@
-[console_scripts]
-docker-logs-web = docker_logs_web.main:cli
