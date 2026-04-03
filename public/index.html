@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Docker Logs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <h1 class="logo">Docker Logs</h1>
+        <div class="search-box">
+          <input type="text" id="search" placeholder="Filter containers..." />
+        </div>
+        <ul id="container-list" class="container-list"></ul>
+      </aside>
+      <main class="main">
+        <div class="toolbar">
+          <span id="current-container" class="current-name">Select a container</span>
+          <div class="toolbar-actions">
+            <label class="autoscroll-label">
+              <input type="checkbox" id="autoscroll" checked />
+              Auto-scroll
+            </label>
+            <button id="clear-btn" class="btn" title="Clear display">Clear</button>
+          </div>
+        </div>
+        <div id="log-output" class="log-output">
+          <div class="empty-state">
+            <p>Select a container from the sidebar to view its logs</p>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
